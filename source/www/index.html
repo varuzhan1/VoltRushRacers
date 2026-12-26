@@ -1,0 +1,19 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><title>VoltRush • Drift League</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="fatal" hidden></div>
+<div id="home">
+<header><strong>V<span>///</span>R</strong><small>DRIFT LEAGUE &nbsp; / &nbsp; 01</small><button id="sound">ЗВУК ВКЛ</button></header>
+<main><div class="eyebrow">АРКАДНЫЕ ГОНКИ</div><h1>VOLT<span>RUSH</span></h1>
+<button id="track" class="row"></button><button id="hero" class="row"></button><button id="mode" class="row"></button>
+<button id="start" class="primary">НА СТАРТ &nbsp; ›</button></main>
+<footer id="record"></footer></div>
+<div id="hud" hidden>
+<div id="position"></div><div id="lap"></div><button id="pause">Ⅱ</button><canvas width="240" height="200" id="map"></canvas>
+<div id="timer"></div><div id="speed"></div><div id="energy"><i></i></div>
+<div id="msg"></div><div id="tip"></div>
+<div id="left"><button data-key="l">◀</button><button data-key="r">▶</button></div>
+<div id="right"><button data-key="b">ТОРМОЗ</button><button data-key="d">ДРИФТ</button><button data-key="a">ТУРБО</button></div>
+</div>
+<section hidden id="panel"><article><div class="eyebrow">VOLT RUSH &nbsp; / &nbsp; DRIFT LEAGUE</div><h2></h2><div id="stats"></div><button id="next" class="primary"></button><button id="quit">В МЕНЮ</button></article></section>
+<script>onerror=function(m){let t=document.getElementById('fatal');t.hidden=false;t.textContent=m}</script>
+<script src="three.min.js"></script><script src="game.js"></script></body></html>
